@@ -3,6 +3,16 @@
 ## 0.15.0 (not yet released)
 Version 0.15 was built in stages between 29 November and 2 December 2026; each stage is listed below, newest first.
 
+### Release review (2 December 2026)
+- Documentation only; no code, test or dependency changed after the first commit.
+- `docs/THIRD_PARTY.md` rewritten as a licensing report that separates what was confirmed from official pages, licence
+  files and binaries, what is only likely, and what is unresolved; it now covers ownership, GitHub's terms for a
+  public repository, Anthropic's output terms, FFmpeg in PyAV, NVIDIA's licence text, Llama, Kokoro and the Whisper
+  models.
+- `INSTALLATION.md` gained a "First launch" section, split into what was observed and what comes from the code.
+- The README now says the wake phrase is off by default; the security document names Google's YouTube API for the
+  optional key.
+
 ### Final GitHub preparation (2 December 2026)
 - Typing is now also refused in `pythonw.exe` (IDLE), any `python*.exe`, `node.exe`, `wscript.exe`, `cscript.exe`,
   `mshta.exe` and `wt.exe`.

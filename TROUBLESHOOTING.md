@@ -8,7 +8,7 @@ You see "Running on the processor". This happened on this laptop with NVIDIA dri
 (`CUDA error: device kernel image is invalid`) and was fixed by updating to 621.40.
 Quit and restart IGRUS after fixing the GPU, because it stays in CPU mode until restarted.
 
-1. Install the current driver from the NVIDIA app / GeForce Experience, nvidia.com, or Acer support.
+1. Install the current driver from the NVIDIA app / GeForce Experience, nvidia.com, or your laptop maker's support site.
 2. Restart Windows.
 3. Test: `ollama run llama3.1:8b "Say hello"` then `ollama ps`. The PROCESSOR column should say GPU.
 

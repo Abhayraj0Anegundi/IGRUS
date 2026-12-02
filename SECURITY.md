@@ -97,7 +97,7 @@ A plan is a short list of steps IGRUS proposes and runs only after you approve i
 | A question about current facts, or "search ..." | Search words | Google News and Wikipedia |
 | You say yes to "search the web?", or "research ..." | The question, **in your own browser, with its cookies and account** | Google |
 | Share prices | Company name or symbol | Yahoo Finance; TradingView if the chart opens there |
-| YouTube | Search words | YouTube |
+| YouTube | Search words, and your API key if you set one (optional) | YouTube, and Google's YouTube Data API only if you set a key |
 | GitHub commands | What `gh` and `git` send | GitHub |
 | Voice model download | Download requests | GitHub, Hugging Face, Python package index |
 

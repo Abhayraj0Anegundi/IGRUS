@@ -3,13 +3,16 @@
 One computer: Windows 11, i9-13900H, RTX 4060 Laptop 8 GB, Python 3.12.10, Ollama 0.40.14 with llama3.1:8b.
 Nothing here has been run on any other computer.
 
-## Current status (2 December 2026, before the first commit; not yet committed)
+## Current status (2 December 2026, after the first commit)
 | Check | Result |
 |---|---|
 | Automated tests, development environment | **946 passed, 0 failed, 0 skipped**; coverage 83% |
 | pyflakes, `pip check` | clean |
-| End-to-end (real model and internet, computer-generated voices, off screen) | **69 of 69** checks, run after the last code change |
-| Clean install from `requirements.lock` | 700 passed in a fresh environment, from an earlier run; **not repeated** since more tests were added |
+| End-to-end (real model and internet, computer-generated voices, off screen) | **69 of 69** checks, run before the first commit; no code has changed since |
+| Fresh clone of the committed repository, with a new environment built from `requirements.lock` | **946 passed**, 0 failed; `pip check` clean; only `coverage` and `pyflakes` (not in the dev requirements) are absent from it |
+| Real first launch from that clone (empty data folder, `--background`) | Started; speech recognition ready after about 37 s; a second launch started nothing; quit left no IGRUS process and logged no errors. Same computer only. Start with Ollama stopped, or without voice models, was **not** repeated in this run |
+| Every module imported, every import declared | 78 modules import (the Kokoro worker is a script, not importable as a module); all third-party imports are declared; none declared is unused; all 8 PowerShell scripts parse |
+| Pinned model downloads | Both pinned Hugging Face revisions still resolve and their `model.bin` hashes match `igrus/voice/checksums.json`; the large model's repository is now named `dropbox-dash/faster-whisper-large-v3-turbo` on the hub |
 | GitHub Actions workflow | The file parses and its install step matches the lock file; it has **never run** |
 | Visual inspection | The panel, every kind of card, the plan review, the Diagnostics window, the Memory window (with no data) and the orb states were rendered offscreen and looked at. Four defects were fixed (below). There is no automated visual test |
 
@@ -55,7 +58,7 @@ Code, fixes and this report come from the same AI assistant (Claude Code). **No 
 ## Run history (newest first)
 Earlier runs, kept as they were written. Their numbers describe the code at that time.
 
-### Corrections after the release audit (2 December 2026, not yet committed)
+### Corrections after the release audit (2 December 2026)
 | Check | Result |
 |---|---|
 | Automated tests, development environment | 934 passed, 0 failed, 0 skipped; coverage 82% |

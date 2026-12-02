@@ -1,29 +1,26 @@
 # Release checklist (v0.15)
 
-Nothing here has been published. Tick an item only after doing it.
+Tick an item only after doing it. An item marked done was checked on the date shown, or on 2 December 2026.
 
 ## Before the first push
-- [ ] Review and commit the changes on `release-prep`
+- [x] The public history starts from one commit with no earlier history (167 files)
 - [ ] Choose and apply the licence (see below). Without one, others may not reuse the code
-- [ ] Check `git log --all --format="%ae %ce"` shows only your GitHub no-reply address
-      (it did on 1 December 2026 for local branches)
+- [x] `git log --all --format="%ae %ce"` shows only the GitHub no-reply address (checked 2 December 2026)
 - [ ] In GitHub > Settings > Emails, turn on "Keep my email addresses private" and "Block command line pushes
       that expose my email"
 - [ ] Push only the branches you intend; do not upload the project folder or any backup copy of it as files
-- [ ] Look through the diff, screenshots and documents once more for anything personal
+- [x] Every committed file was scanned for tokens, personal data and local paths (2 December 2026): none found
 - [x] The owner's private preparation note and the old planning documents under `docs/` are excluded by `.gitignore`
       and removed from the index. They stay on the owner's disk, **and they are still in the existing local
       commits**: pushing this branch's history would publish them. Start the public history from one clean first
       commit instead (see "First commit")
 
 ## First commit
-- [ ] Choose how the public history starts. Pushing `release-prep` as it is uploads the 48 local commits, including
-      the excluded documents in their older versions. To avoid that without rewriting anything, create a new
-      branch with no history, commit the current files once, and push that branch as `main`; `release-prep` stays
-      on your disk with its history
-- [ ] Check the commit contains only the intended files (about 167): no archived planning documents, no private notes,
-      no `__pycache__`, no backups folder
-- [ ] Run the tests and the end-to-end script once more on exactly what is committed
+- [x] The public history starts from one clean commit; no earlier history is published
+- [x] The commit contains only the intended files (167): no archived planning documents, no private notes, no
+      `__pycache__`, no backups folder
+- [x] The full test suite passed on a fresh clone of that commit with a fresh environment (2 December 2026)
+- [ ] After the push, watch the first GitHub Actions run and fix anything it finds
 
 ## Licence
 - [ ] Read [THIRD_PARTY.md](THIRD_PARTY.md), especially "Still uncertain"

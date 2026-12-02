@@ -59,6 +59,19 @@ the processor, much more slowly.
 Follow the five-minute check in [docs/VOICE_TEST.md](docs/VOICE_TEST.md#check-the-spoken-voice-5-minutes).
 No automated test can hear the loudspeaker.
 
+## First launch
+**Observed on 2 December 2026**, starting from a fresh clone with a fresh environment and an empty data folder
+(`run.ps1 -Background` equivalent), on the development computer only:
+- IGRUS created its data folder with `igrus.db`, `settings.json`, `igrus.lock` and `logs\igrus.log`.
+- Speech recognition took about 37 seconds to load the first time (`large-v3-turbo` on the graphics card).
+- Starting a second copy did nothing: only one runs. Quitting closed every IGRUS process and logged no errors.
+- Defaults written to `settings.json`: wake phrase off, microphone not muted, Kokoro voice `bm_george`, model
+  `llama3.1:8b`, online lookups on, no home city and no project folder.
+
+**From the code and the automated tests, not observed in that run:** `run.ps1` opens the orb and the panel;
+`-Background` shows only the tray icon and a small card. If Ollama is not running, a card says "Local AI unavailable"
+with a **Start Ollama** button, and the interface keeps working. Without the voice models you can still type.
+
 ## Microphone
 In **Settings > Privacy & security > Microphone**, allow desktop apps. The wake phrase is off until you tick
 it in the tray menu; while on, the microphone stays open. See [SECURITY.md](SECURITY.md).
@@ -86,6 +99,7 @@ Ollama and speech recognition use the processor by themselves. Expect several ti
 |---|---|
 | On the development computer | Verified |
 | Fresh environment on the same computer (new folder, new packages, empty data) | Verified, see [docs/TEST_REPORT.md](docs/TEST_REPORT.md) |
+| Fresh clone of the repository with a new environment built from the lock file (2 December 2026) | Verified: 946 tests passed, `pip check` clean, a real first launch and quit worked (same computer) |
 | Another physical computer | **NOT VERIFIED** |
 | Computer without an NVIDIA card | **NOT VERIFIED** |
 | Without Ollama or the model already installed | **NOT VERIFIED** |

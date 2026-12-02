@@ -94,7 +94,7 @@ powershell -ExecutionPolicy Bypass -File .\setup.ps1
 & "$env:LOCALAPPDATA\IGRUS\venv\Scripts\python.exe" -m igrus.voice.download --best
 powershell -ExecutionPolicy Bypass -File .\run.ps1
 ```
-`--best` (about 4 GB more) brings the Kokoro voice and graphics-card recognition; without it you get the Windows voice and the smaller recognition model. `setup.ps1` also adds Desktop and Start menu shortcuts (Ctrl+Alt+O). Full steps and a checklist: [INSTALLATION.md](INSTALLATION.md). Settings: [CONFIGURATION.md](CONFIGURATION.md).
+`--best` (about 4 GB more) brings the Kokoro voice and graphics-card recognition; without it you get the Windows voice and the smaller recognition model. **The wake phrase is off by default**: tick **Wake word** in the tray menu to turn it on (the microphone then stays open); until then use Ctrl+Alt+I, the Talk button, or type. `setup.ps1` also adds Desktop and Start menu shortcuts (Ctrl+Alt+O). Full steps and a checklist: [INSTALLATION.md](INSTALLATION.md). Settings: [CONFIGURATION.md](CONFIGURATION.md).
 
 Things to say: "How is my laptop?", "Set a timer for 5 minutes", "Open YouTube", "Search my documents for resume" (then choose a folder), "Create a file called groceries" (then "yes"), "Check the weather in Pune and then remind me at 7 pm to study", "Make a plan to start a coding project called Demo and remind me tomorrow at 6 pm to work on it". A 3 to 5 minute walkthrough: [docs/DEMO.md](docs/DEMO.md).
 
