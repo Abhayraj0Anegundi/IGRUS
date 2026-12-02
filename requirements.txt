@@ -1,0 +1,12 @@
+PySide6-Essentials>=6.8,<7
+# System information and documents
+psutil>=6
+pypdf>=5
+python-docx>=1.1
+openpyxl>=3.1
+# Voice
+numpy>=1.26,<3
+sounddevice>=0.4.6
+faster-whisper>=1.2,<2
+kokoro-onnx>=0.4
+huggingface_hub

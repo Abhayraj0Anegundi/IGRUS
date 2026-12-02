@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.env
+*.db
+*.db-*
+*.log
+settings.json
+*.wav
+.coverage
+backups/
+
+docs/archive/
+docs/INTERVIEW_PREPARATION.md
