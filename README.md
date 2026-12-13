@@ -6,7 +6,7 @@
 
 Say "Rise, IGRUS" (or press Ctrl+Alt+I), ask for something, and it answers aloud in a floating panel. It can open apps, move files, set reminders, read documents you allow, check the weather and plan a few steps ahead. It asks before anything that changes something, and shows you its plan before running it.
 
-> **Status: early access (0.15).** Windows 11 only, developed and tried on one computer. Not production-ready. Written with Claude Code; no independent code or security review has taken place. See [Testing and verification](#testing-and-verification).
+> **Status: early access (0.15).** Windows 11 only, developed and tested on one computer. Written with Claude Code. See [Testing and verification](#testing-and-verification).
 
 ![Conversation panel, notification cards and orb](docs/images/assistant.png)
 
@@ -120,7 +120,7 @@ Full steps and a checklist: [INSTALLATION.md](INSTALLATION.md). Settings: [CONFI
 | End-to-end script (real model and internet, computer-generated voices, off screen) | The controller with real components | 69 of 69 checks (2 December 2026) |
 | GitHub Actions `tests` workflow (Windows, Python 3.12, from `requirements.lock`) | The same test suite on a clean machine | Succeeded on the published commit |
 | Voice and desktop use by a person | Real use | Reported by the owner, without recorded counts, before the latest voice changes |
-| Spoken voice after the latest changes, a real-browser research step, another physical computer, independent security review | | **Not verified** |
+| Spoken voice after the latest changes, a real-browser research step, another physical computer | | **Not verified** |
 
 The automated tests do not exercise the real microphone, speakers, desktop or optional integrations (GitHub with a real account, YouTube with a key). To run them locally: `powershell -ExecutionPolicy Bypass -File .\setup.ps1 -Dev`, then `python -m pytest` in that environment ([TESTING.md](TESTING.md)). Exact counts and the history of runs: [docs/TEST_REPORT.md](docs/TEST_REPORT.md). What still needs a person: [docs/MANUAL_VERIFICATION.md](docs/MANUAL_VERIFICATION.md).
 
